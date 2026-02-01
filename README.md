@@ -1,4 +1,6 @@
 # CVE Automation Working Group Git Pilot
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fcvelist.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fcvelist?ref=badge_shield)
+
 
 The [CVE Automation Working
 Group](https://github.com/CVEProject/automation-working-group) is
@@ -46,3 +48,7 @@ the vulnerability, as supported by the full CVE JSON schema.
 
 Direct questions, comments, or concerns about use of this repo to the CVE
 Team using the [CVE Request web form](https://cveform.mitre.org). 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fcvelist.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhttps-quantumblockchainai-atlassian-net%2Fcvelist?ref=badge_large)
